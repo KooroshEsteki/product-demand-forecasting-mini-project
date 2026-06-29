@@ -18,7 +18,7 @@ from sklearn.metrics import r2_score, mean_squared_error
 # STEP 1 + STEP 2: Reading the Dataset
 # 
 
-DATA_PATH = "product_demand.csv"
+DATA_PATH = "Historical Product Demand.csv"
 
 df = pd.read_csv(DATA_PATH)
 
